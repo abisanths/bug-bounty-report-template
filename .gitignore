@@ -1,0 +1,4 @@
+# Dependencies
+*.log
+# OS files
+*.DS_Store
