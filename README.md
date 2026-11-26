@@ -35,3 +35,5 @@ MIT - Free to use and modify
 ---
 
 *Created by ABISANTH*
+- `BUG-BOUNTY-TEMPLATE.md` - Full bug bounty report template
+- `LICENSE` - MIT License
