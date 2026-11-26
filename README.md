@@ -14,13 +14,12 @@ A comprehensive, professional markdown template for documenting security vulnera
 
 ## 📁 Files
 
-- `README.md` - This template (use as-is)
-- `template.md` - Full template copy
+- `BUG-BOUNTY-TEMPLATE.md` - Full bug bounty report template
 - `LICENSE` - MIT License
 
 ## 🚀 Usage
 
-1. Copy `template.md` to create new reports
+1. Copy `BUG-BOUNTY-TEMPLATE.md` to create new reports
 2. Fill in the placeholders with your findings
 3. Submit to target/bug bounty program
 
@@ -35,5 +34,3 @@ MIT - Free to use and modify
 ---
 
 *Created by ABISANTH*
-- `BUG-BOUNTY-TEMPLATE.md` - Full bug bounty report template
-- `LICENSE` - MIT License
